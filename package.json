@@ -1,7 +1,7 @@
 {
   "name": "fetch-backoff",
   "version": "0.2.0",
-  "description": "Zero-dependency fetch wrapper with configurable retry, exponential backoff, jitter, 202-polling, and circuit timeout",
+  "description": "Zero-dependency fetch wrapper with retry for idempotent methods, exponential backoff, jitter, 202 polling and per-request timeouts",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
